@@ -1,0 +1,58 @@
+{
+    "folders": [
+        {
+            "name": "/invaliddomain/LearningVerseProject",
+            "path": "C:/Projects/UEFN/Learning/LearningVerseProject/Content"
+        },
+        {
+            "name": "/invaliddomain/LearningVerseProject (Assets)",
+            "path": "C:/Users/TheRAVAGE/AppData/Local/UnrealEditorFortnite/Saved/VerseProject/LearningVerseProject/LearningVerseProject-Assets"
+        },
+        {
+            "name": "vproject - DO NOT MODIFY",
+            "path": "C:/Users/TheRAVAGE/AppData/Local/UnrealEditorFortnite/Saved/VerseProject/LearningVerseProject/vproject"
+        },
+        {
+            "name": "/Verse.org",
+            "path": "C:/Users/TheRAVAGE/AppData/Local/UnrealEditorFortnite/Saved/VerseProject/LearningVerseProject/Verse"
+        },
+        {
+            "name": "/UnrealEngine.com",
+            "path": "C:/Users/TheRAVAGE/AppData/Local/UnrealEditorFortnite/Saved/VerseProject/LearningVerseProject/UnrealEngine"
+        },
+        {
+            "name": "/Fortnite.com",
+            "path": "C:/Users/TheRAVAGE/AppData/Local/UnrealEditorFortnite/Saved/VerseProject/LearningVerseProject/Fortnite"
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "**/*.uasset": true,
+            "**/*.umap": true,
+            "**/*.png": true,
+            "**/*.jpg": true,
+            "**/*.tga": true,
+            "_INT": true,
+            "**/*.vproject": true,
+            "__ExternalActors__": true,
+            "__ExternalObjects__": true,
+            "Collections": true,
+            "Developers": true
+        },
+        "files.autoSave": "onWindowChange",
+        "workbench.colorTheme": "Default High Contrast",
+        "editor.bracketPairColorization.enabled": false,
+        "editor.acceptSuggestionOnEnter": "off"
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "Verse Debug",
+                "type": "verse",
+                "request": "attach",
+                "debugServer": 1961
+            }
+        ]
+    }
+}
